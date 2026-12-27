@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>AutoLens · 课设工作台</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="token" content="__TOKEN__"><link rel="stylesheet" href="/desk.css">
+<script src="/desk.js" defer></script></head>
+<body>
+<header><div class="brand"><svg width="35" height="35" viewBox="0 0 36 36"><rect width="36" height="36" rx="12" fill="#1657bc"/><path d="M14 5Q3 18 14 31Q25 18 14 5" fill="white"/><path d="M26 6Q19 18 26 30" fill="none" stroke="#a4ceff" stroke-width="4"/></svg>AutoLens <small>0.2</small></div>
+<span id="license"></span><div class="grow"></div>
+<button id="settings">系统设置</button><button id="import">导入镜头</button>
+<button class="primary" id="create">＋ 新建任务</button></header>
+<div id="message" hidden></div>
+<div class="shell"><aside><button id="home">镜头库</button><h4>优化任务</h4><nav></nav>
+<div class="hint">课设 · 球面镜头<br>F / d / C 三色等权<br>40 lp/mm · 每 1° 复核</div></aside>
+<main><div id="task"></div><div id="work"></div></main></div>
+<dialog id="dialog"><form id="form"><div class="row"><h2 id="title"></h2><div class="grow"></div><button type="button" id="cancel">关闭</button></div><div id="options"></div><p id="problem"></p><div class="row end"><button class="primary" id="submit">确认</button></div></form></dialog>
+<div id="toast" hidden></div></body></html>

@@ -1,0 +1,51 @@
+{
+  "sources": [
+    "runs/trial07/seed-s2.zmx"
+  ],
+  "focal": 38.0,
+  "focalTolerance": 0.01,
+  "fNumber": 2.5,
+  "fTolerance": 0.001,
+  "lengthMax": 60.0,
+  "backMin": 10.0,
+  "frequency": 40,
+  "threshold": 0.4,
+  "distortionGoal": 1.0,
+  "minGlass": 2,
+  "minAir": 0.5,
+  "maxGlass": 12,
+  "maxAir": 20,
+  "fields": [
+    0,
+    12,
+    21,
+    26,
+    30
+  ],
+  "auditStep": 1,
+  "auditSample": 4,
+  "cores": 6,
+  "stages": [
+    {
+      "length": 59.94,
+      "back": 10.05,
+      "mtf": 0.406,
+      "edge": 0.025,
+      "focusWeight": 70,
+      "geomWeight": 5,
+      "mtfWeight": 8,
+      "distortion": 1.5,
+      "cycles": 50,
+      "sample": 3,
+      "fields": [
+        0,
+        12,
+        21,
+        25,
+        27,
+        30
+      ],
+      "method": "MTF"
+    }
+  ]
+}

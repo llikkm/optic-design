@@ -1,0 +1,130 @@
+{
+  "sources": [
+    "../光设原初始结构/初始第二版2.zmx"
+  ],
+  "focal": 38.0,
+  "focalTolerance": 0.01,
+  "fNumber": 2.5,
+  "fTolerance": 0.001,
+  "lengthMax": 60.0,
+  "backMin": 10.0,
+  "frequency": 40,
+  "threshold": 0.4,
+  "distortionGoal": 1.0,
+  "minGlass": 2,
+  "minAir": 0.5,
+  "maxGlass": 12,
+  "maxAir": 20,
+  "fields": [
+    0,
+    12,
+    21,
+    26,
+    30
+  ],
+  "auditStep": 1,
+  "auditSample": 4,
+  "cores": 6,
+  "stages": [
+    {
+      "method": "Contrast",
+      "fitGlass": true,
+      "dispersion": 210,
+      "length": 59.94,
+      "back": 10.05,
+      "edge": 0.025,
+      "focusWeight": 100,
+      "geomWeight": 10,
+      "mtfWeight": 1,
+      "distortion": 1,
+      "cycles": 50,
+      "sample": 3
+    },
+    {
+      "method": "Contrast",
+      "length": 59.97,
+      "back": 10.025,
+      "edge": 0.02,
+      "focusWeight": 200,
+      "geomWeight": 10,
+      "mtfWeight": 1,
+      "distortion": 1,
+      "cycles": 50,
+      "sample": 3
+    },
+    {
+      "method": "MTF",
+      "mtf": 0.5,
+      "length": 59.94,
+      "back": 10.05,
+      "edge": 0.025,
+      "focusWeight": 40,
+      "geomWeight": 8,
+      "mtfWeight": 10,
+      "distortion": 1,
+      "cycles": 50,
+      "sample": 2
+    },
+    {
+      "length": 59.94,
+      "back": 10.05,
+      "mtf": 0.427,
+      "edge": 0.025,
+      "focusWeight": 50,
+      "geomWeight": 4,
+      "mtfWeight": 5,
+      "distortion": 1.3,
+      "cycles": 50,
+      "sample": 2,
+      "fields": [
+        0,
+        16,
+        21,
+        26,
+        30
+      ],
+      "method": "MTF"
+    },
+    {
+      "length": 59.94,
+      "back": 10.05,
+      "mtf": 0.418,
+      "edge": 0.025,
+      "focusWeight": 100,
+      "geomWeight": 10,
+      "mtfWeight": 5,
+      "distortion": 1.4,
+      "cycles": 10,
+      "sample": 3,
+      "fields": [
+        0,
+        16,
+        21,
+        26,
+        30
+      ],
+      "method": "MTF"
+    },
+    {
+      "length": 59.94,
+      "back": 10.05,
+      "mtf": 0.406,
+      "edge": 0.025,
+      "focusWeight": 70,
+      "geomWeight": 5,
+      "mtfWeight": 8,
+      "distortion": 1.5,
+      "cycles": 50,
+      "sample": 3,
+      "fields": [
+        0,
+        12,
+        21,
+        25,
+        27,
+        30
+      ],
+      "method": "MTF"
+    }
+  ]
+}
